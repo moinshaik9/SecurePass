@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.securepass.controller.VaultController"
+      spacing="10" alignment="CENTER">
+
+    <Label text="🔐 SecurePass Vault"/>
+
+    <HBox spacing="5">
+        <TextField fx:id="siteField" promptText="Website"/>
+        <TextField fx:id="usernameField" promptText="Username"/>
+        <TextField fx:id="passwordField" promptText="Password"/>
+        <Button text="Add" onAction="#handleAdd"/>
+    </HBox>
+
+    <TableView fx:id="table" prefHeight="250">
+        <columns>
+            <TableColumn fx:id="siteCol" text="Site"/>
+            <TableColumn fx:id="userCol" text="Username"/>
+            <TableColumn fx:id="passCol" text="Password"/>
+        </columns>
+    </TableView>
+
+    <Button text="Delete Selected" onAction="#handleDelete"/>
+
+</VBox>

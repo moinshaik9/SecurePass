@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml"
+      alignment="CENTER"
+      spacing="10">
+
+    <Label text="SecurePass Login" />
+
+    <TextField promptText="Username" />
+
+    <PasswordField promptText="Password" />
+
+    <Button text="Login" />
+
+</VBox>
